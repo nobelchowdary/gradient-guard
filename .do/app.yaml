@@ -1,0 +1,19 @@
+name: gradient-guard
+region: nyc
+services:
+- name: gradient-guard-web
+  github:
+    branch: main
+    deploy_on_push: true
+    repo: nobelchowdary/gradient-guard
+  build_command: npx prisma generate && npm run build
+  run_command: npm start
+  http_port: 3000
+  instance_count: 1
+  instance_size_slug: basic-s
+  envs:
+  - key: DATABASE_URL
+    value: "${DATABASE_URL}"
+    type: SECRET
+  - key: NODE_ENV
+    value: production
