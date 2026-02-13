@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GradientGuard 🛡️
 
-## Getting Started
+**Autonomous Security Agent powered by DigitalOcean Gradient™ AI.**
 
-First, run the development server:
+GradientGuard connects to your repositories, uses fine-tuned LLMs running on DigitalOcean's high-performance GPU infrastructure to analyze code context, and autonomously opens Pull Requests to fix security vulnerabilities.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Built For
+**DigitalOcean Gradient™ AI Hackathon**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
+- **Mission Control Dashboard**: Real-time visualization of agent activities.
+- **Autonomous Scans**: Simulates cloning and analyzing repo content.
+- **Context-Aware Fixes**: Uses (mocked) fine-tuned models to specific repository patterns.
+- **One-Click Remediation**: Approve and merge security fixes instantly.
+- **Agent Visualizer**: Dynamic UI showing the "brain" of the agent at work.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏗️ Architecture
+This project is designed to run on **DigitalOcean App Platform** connecting to **Gradient™ AI** for inference.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [View System Architecture (Mermaid Diagram)](./ARCHITECTURE.md)
+- **Current State**: High-Fidelity Prototype (Simulated AI Logic for Demo purposes).
 
-## Learn More
+## 🛠️ Tech Stack
+- **Frontend**: Next.js 14 (App Router), TypeScript
+- **Styling**: TailwindCSS v4, Framer Motion (Animations)
+- **Icons**: Lucide React
+- **AI Infrastructure**: DigitalOcean Gradient™ (Simulated via SDK abstraction)
 
-To learn more about Next.js, take a look at the following resources:
+## 🏃‍♂️ Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1.  **Install Dependencies**
+    ```bash
+    npm install
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2.  **Run Development Server**
+    ```bash
+    npm run dev
+    ```
 
-## Deploy on Vercel
+3.  **Open Browser**
+    Navigate to `http://localhost:3000`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📸 Screenshots
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*(Add screenshots here)*
+
+## 📄 License
+MIT

@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Scan {
+  id              String          @id @default(uuid())
+  createdAt       DateTime        @default(now())
+  repoUrl         String
+  analyzedFiles   Int             @default(0)
+  status          String          @default("completed")
+  vulnerabilities Vulnerability[]
+}
+
+model Vulnerability {
+  id          String   @id @default(uuid()) // Unique ID for DB
+  scanId      String
+  file        String
+  line        Int
+  description String
+  severity    String
+  cwe         String?
+  fixed       Boolean  @default(false)
+  scan        Scan     @relation(fields: [scanId], references: [id])
+}
